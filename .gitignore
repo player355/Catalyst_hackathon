@@ -29,3 +29,4 @@ vite.log
 *.njsproj
 *.sln
 *.sw?
+.env
