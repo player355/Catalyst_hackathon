@@ -1,0 +1,47 @@
+JOHN DOE
+Senior Software Engineer
+john.doe@email.com | linkedin.com/in/johndoe | github.com/johndoe
+
+SUMMARY
+Experienced software engineer with 6 years of full-stack development experience. Passionate about building scalable web applications and mentoring junior developers. Strong background in JavaScript/TypeScript ecosystems.
+
+EXPERIENCE
+
+Senior Software Engineer | TechCorp Inc. | 2021 – Present
+- Led development of a React-based dashboard serving 500K+ daily active users
+- Architected a microservices backend using Node.js and Express
+- Migrated legacy MySQL database to PostgreSQL, improving query performance by 40%
+- Implemented Redis caching layer reducing API response times by 60%
+- Set up CI/CD pipelines using GitHub Actions and deployed to AWS ECS
+
+Software Engineer | StartupXYZ | 2019 – 2021
+- Built and maintained React applications with TypeScript
+- Developed RESTful APIs using Node.js and Express
+- Worked with PostgreSQL for data persistence
+- Wrote unit tests using Jest and React Testing Library
+- Collaborated with the design team to implement responsive UI components
+
+Junior Developer | WebAgency | 2018 – 2019
+- Built websites using HTML, CSS, JavaScript, and jQuery
+- Assisted in developing Node.js backend services
+- Participated in code reviews and agile ceremonies
+
+EDUCATION
+
+B.S. Computer Science | State University | 2018
+- GPA: 3.7/4.0
+- Relevant coursework: Data Structures, Algorithms, Database Systems, Web Development
+
+SKILLS
+
+Languages: JavaScript, TypeScript, Python, SQL
+Frontend: React, Next.js, HTML5, CSS3, Tailwind CSS
+Backend: Node.js, Express, REST APIs
+Databases: PostgreSQL, MongoDB, Redis
+Cloud: AWS (EC2, S3, Lambda, RDS, ECS), Docker
+Testing: Jest, React Testing Library, Cypress
+Tools: Git, GitHub Actions, Jira, Figma
+
+CERTIFICATIONS
+- AWS Certified Solutions Architect – Associate (2023)
+- MongoDB Certified Developer (2022)

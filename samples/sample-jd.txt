@@ -1,0 +1,27 @@
+We are looking for a Senior Full-Stack Engineer to join our growing product team. You will be working on a modern web application serving millions of users worldwide.
+
+Responsibilities:
+- Design, develop, and maintain scalable web applications using React and Node.js
+- Build and optimize RESTful APIs and GraphQL endpoints
+- Work with PostgreSQL and Redis for data storage and caching
+- Implement CI/CD pipelines and maintain cloud infrastructure on AWS
+- Write clean, testable code with comprehensive unit and integration tests
+- Collaborate with cross-functional teams including design, product, and QA
+- Participate in code reviews and mentor junior developers
+
+Requirements:
+- 5+ years of experience in full-stack web development
+- Strong proficiency in React (including hooks, context, and state management)
+- Advanced experience with Node.js and Express
+- Solid understanding of PostgreSQL and database design
+- Experience with AWS services (EC2, S3, Lambda, RDS)
+- Proficiency in TypeScript
+- Familiarity with Docker and container orchestration
+- Strong understanding of REST API design principles
+- Experience with automated testing (Jest, React Testing Library)
+
+Nice to have:
+- Experience with GraphQL
+- Knowledge of Redis and caching strategies
+- Experience with microservices architecture
+- Familiarity with Terraform or CloudFormation
