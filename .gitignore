@@ -11,6 +11,13 @@ node_modules
 dist
 dist-ssr
 *.local
+.env
+.env.local
+.node_tmp/
+node-v20.11.1*
+*.tar.gz
+package-lock 2.json
+vite.log
 
 # Editor directories and files
 .vscode/*
